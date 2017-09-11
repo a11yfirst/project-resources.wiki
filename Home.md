@@ -11,7 +11,7 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 
 ### 2. Plugin development tasks
 * heading plugin: label changes
-* blockformat plugin: functionality issues, checkmarks, toggling, add new items, Help dialog
+* blockformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
 * helpgettingstarted plugin
 
 ### 3. Other development tasks
