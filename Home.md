@@ -15,10 +15,8 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 * helpgettingstarted plugin
 
 ### 3. Other development tasks
-* need version of editor (separate repo?) with only the necessary CKEditor plugins, plus our own
+* how to create version of editor (zip file or separate repo?) with only the CKEditor plugins that our toolbar plugins need
+* refactor HTML sample files so there is only one config.js and one styles.css that they all can use
 * provide sample HTML files for using A11yFirst plugin features: esp. Heading and Block Format
 * add separator between [B I] and Tx buttons
 * change Tx tooltip to Remove Styles
-* refactor HTML files so there is only one config.js and one styles.css that they all can use
-
-
