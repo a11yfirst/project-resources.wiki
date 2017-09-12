@@ -23,6 +23,7 @@ Updated: Tue 12 Sep 2017
 ## Completed tasks
 * revert plugins-dev repository to Jun 22nd commit
 * rename plugins: a11yheading, a11yformat, a11ystylescombo
+* delete example files no longer needed
 * update copyright messages: add year
 * add justification buttons to toolbar
 * add separator between [B I] and Tx buttons
