@@ -2,7 +2,8 @@ This wiki contains resources for the A11yFirst project, including feature requir
 
 Please see the [design-resources wiki](https://github.com/a11yfirst/design-resources/wiki) for design-related specifications and resources.
 
-## To Do: 12 Sep 2017
+## To Do
+Updated: Tue 12 Sep 2017
 
 ### Plugin development tasks: NH
 * rename plugins: a11yheading, a11yformat, a11ystylescombo
@@ -22,5 +23,5 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 * provide sample HTML files for using A11yFirst plugin features: esp. Heading and Block Format
 * change Tx tooltip to Remove Styles
 
-## Completed
+## Completed tasks
 * revert plugins-dev repository to Jun 22nd commit
