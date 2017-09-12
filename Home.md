@@ -6,7 +6,6 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 Updated: Tue 12 Sep 2017
 
 ### Plugin development tasks: NH
-* rename plugins: a11yheading, a11yformat, a11ystylescombo
 * add separator between [B I] and Tx buttons
 * add justification buttons to toolbar
 * add CSS for menubutton contrast and bold checkmark
@@ -25,3 +24,5 @@ Updated: Tue 12 Sep 2017
 
 ## Completed tasks
 * revert plugins-dev repository to Jun 22nd commit
+* rename plugins: a11yheading, a11yformat, a11ystylescombo
+* update copyright messages: add year
