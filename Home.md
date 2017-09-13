@@ -14,7 +14,7 @@ Updated: Tue 12 Sep 2017
 * a11yfirsthelp plugin
 
 ### Other development tasks
-* create version of editor that contains only the plugins specified by our toolbar design
+* create version of editor that contains only the plugins required by our toolbar design
 * refactor HTML sample files so there is only one config.js and one styles.css that they all can use
 * provide sample HTML files for using A11yFirst plugin features: esp. Heading and Format
 * change Tx tooltip to Remove Styles
