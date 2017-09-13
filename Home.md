@@ -6,8 +6,6 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 Updated: Tue 12 Sep 2017
 
 ### Plugin development tasks: NH
-* add CSS for menubutton contrast and bold checkmark
-* heading plugin: label changes
 * blockformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
 
 ### Plugin development tasks: JG
@@ -27,4 +25,6 @@ Updated: Tue 12 Sep 2017
 * update copyright messages: add year
 * add justification buttons to toolbar
 * add separator between [B I] and Tx buttons
+* add menubutton CSS for opacity for disabled menuitems and checkmark styling
+* heading plugin: replaced "Remove format" label with "Normal text"
 * added notes re. CSS constraints at [Plugins and CSS](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
