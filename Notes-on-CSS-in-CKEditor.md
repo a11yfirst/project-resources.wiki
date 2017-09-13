@@ -1,0 +1,2 @@
+## 12 Sep 2017
+* Attempted to move the CSS modifications for `menubutton` in `skins/a11yfirst/menu.css` to the `HEAD` section of the `index.html` sample page without success. The style modifications were not recognized from `index.html`.
