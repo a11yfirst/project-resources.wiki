@@ -6,7 +6,8 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 Updated: Tue 12 Sep 2017
 
 ### Plugin development tasks: NH
-* blockformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
+* a11yheading plugin: how to fix focus problem when menu is closed without selecting a menuitem
+* a11yformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
 
 ### Plugin development tasks: JG
 * reintegrate Accessibility Checker
@@ -20,11 +21,11 @@ Updated: Tue 12 Sep 2017
 
 ## Completed tasks
 * revert plugins-dev repository to Jun 22nd commit
-* rename plugins: a11yheading, a11yformat, a11ystylescombo
+* rename plugins: a11yformat, a11yheading, a11ystylescombo
 * delete example files no longer needed
 * update copyright messages: add year
 * add justification buttons to toolbar
 * add separator between [B I] and Tx buttons
 * add menubutton CSS for opacity for disabled menuitems and checkmark styling
-* heading plugin: replaced "Remove format" label with "Normal text"
+* a11yheading plugin: replaced "Remove format" label with "Normal text"
 * added notes re. CSS constraints at [Plugins and CSS](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
