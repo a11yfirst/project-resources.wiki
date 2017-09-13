@@ -27,4 +27,4 @@ Updated: Tue 12 Sep 2017
 * update copyright messages: add year
 * add justification buttons to toolbar
 * add separator between [B I] and Tx buttons
-* added [notes on CSS constraints](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
+* added notes re. CSS constraints at [Plugins and CSS](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
