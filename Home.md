@@ -14,9 +14,9 @@ Updated: Tue 12 Sep 2017
 * a11yfirsthelp plugin
 
 ### Other development tasks
-* how to create version of editor (zip file or separate repo?) with only the CKEditor plugins that our toolbar plugins need
+* create version of editor that contains only the plugins specified by our toolbar design
 * refactor HTML sample files so there is only one config.js and one styles.css that they all can use
-* provide sample HTML files for using A11yFirst plugin features: esp. Heading and Block Format
+* provide sample HTML files for using A11yFirst plugin features: esp. Heading and Format
 * change Tx tooltip to Remove Styles
 
 ## Completed tasks
