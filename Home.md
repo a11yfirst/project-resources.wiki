@@ -6,7 +6,6 @@ Please see the [design-resources wiki](https://github.com/a11yfirst/design-resou
 Updated: Fri 15 Sep 2017
 
 ### Plugin development tasks: NH
-* a11yheading plugin: label for Level 1 when oneLevel1 config. option is true
 * a11yformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
 
 ### Plugin development tasks: JG
@@ -32,3 +31,4 @@ Updated: Fri 15 Sep 2017
 * add menubutton CSS for opacity for disabled menuitems and checkmark styling
 * a11yheading plugin: replaced "Remove format" label with "Normal text"
 * added notes re. CSS constraints at [Plugins and CSS](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
+* a11yheading plugin: modify label for Level 1 when oneLevel1 config. option is true
