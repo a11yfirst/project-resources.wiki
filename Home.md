@@ -29,6 +29,6 @@ Updated: Fri 15 Sep 2017
 * add justification buttons to toolbar
 * add separator between [B I] and Tx buttons
 * add menubutton CSS for opacity for disabled menuitems and checkmark styling
-* a11yheading plugin: replaced "Remove format" label with "Normal text"
+* a11yheading plugin: replace "Remove format" label with "Normal text"
 * added notes re. CSS constraints at [Plugins and CSS](https://github.com/a11yfirst/project-resources/wiki/Plugins-and-CSS)
 * a11yheading plugin: modify label for Level 1 when oneLevel1 config. option is true
