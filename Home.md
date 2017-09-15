@@ -3,15 +3,18 @@ This wiki contains resources for the A11yFirst project, including feature requir
 Please see the [design-resources wiki](https://github.com/a11yfirst/design-resources/wiki) for design-related specifications and resources.
 
 ## To Do
-Updated: Tue 12 Sep 2017
+Updated: Fri 15 Sep 2017
 
 ### Plugin development tasks: NH
-* a11yheading plugin: how to fix focus problem when menu is closed without selecting a menuitem
+* a11yheading plugin: label for Level 1 when oneLevel1 config. option is true
 * a11yformat plugin: functionality issues, checkmarks, toggling, new menuitems, Help dialog
 
 ### Plugin development tasks: JG
 * reintegrate Accessibility Checker
 * a11yfirsthelp plugin
+
+### Plugin development: nice to have
+* a11yheading plugin: fix focus problem when menu is closed without selecting a menuitem (e.g. clicking on Heading button while menu is open)
 
 ### Other development tasks
 * create version of editor that contains only the plugins required by our toolbar design
