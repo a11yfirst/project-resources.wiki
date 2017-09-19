@@ -11,22 +11,23 @@
   * Options
     * Blockquote
     * Pre-formatted (pre)
+    * Address
     * Add "Normal text"
 * Heading Menu
   * Issues
     * People don't understand why H1 is disabled 
   * Changes
     * "Remove Format" -> "Normal Text"
-* Image ALT text checking
-  * Check document on insert for ALT text
-  * This is a plug-in that only allows editing of ALT text
 * Accessibility Checker
 
 ## Nice To Have Features
-* Language change button
-* Link Checker
+* Link Checker (Priority 1)
   * Use of a URL as display test
   * Use of poor display test (e.g. click here)
+* Image ALT text checking (Priority 2)
+  * Check document on insert for ALT text
+  * This is a plug-in that only allows editing of ALT text
+* Language change button
 * List style options
   * No-bullet
   * Extra line spacing
