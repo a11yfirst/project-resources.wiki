@@ -12,22 +12,22 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 #### Link Type: `URL`
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
-| *empty*      | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| *empty*      | test.org | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| test         | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the URL for the link' | Dismiss dialog with `OK` | Focus: URL |
-| test.org     | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
-| test.org     | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
-| test         | test.org | Select `OK` | Link is inserted in document | n/a | n/a |
+| *empty*      | *empty*           | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| *empty*      | test.org          | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| test         | *empty*           | Select `OK` | Warning dialog with `OK` button; 'Please type the URL for the link' | Dismiss dialog with `OK` | Focus: URL |
+| test.org     | test.org          | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
+| test.org     | test.org          | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
+| test         | test.org          | Select `OK` | Link is inserted in document | n/a | n/a |
 
 #### Link Type: E-mail
-| Display Text | E-Mail Address | User action | System response & message | User action | System response |
-| ------------ | -------------- | ----------- | ------------------------- | ----------- | -------------- |
-| *empty*     | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| *empty*    | test.org | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| test        | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the e-mail address for the link' | Dismiss dialog with `OK` | Focus: URL |
-| someone@test.org   | someone@test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the e-mail address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
-| someone@test.org   | someone@test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the email address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
-| test       | someone@test.org | Select `OK` | Link is inserted in document | n/a | n/a |
+| Display Text   | E-Mail Address | User action | System response & message | User action | System response |
+| -------------- | -------------- | ----------- | ------------------------- | ----------- | -------------- |
+| *empty*        | *empty*        | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| *empty*        | `abc@test.org` | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| test           | *empty*        | Select `OK` | Warning dialog with `OK` button; 'Please type the e-mail address for the link' | Dismiss dialog with `OK` | Focus: URL |
+| `abc@test.org` | `abc@test.org` | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the e-mail address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
+| `abc@test.org` | `abc@test.org` | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the email address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
+| test           | `abc@test.org` | Select `OK` | Link is inserted in document | n/a | n/a |
 
 
 #### Adding a link
