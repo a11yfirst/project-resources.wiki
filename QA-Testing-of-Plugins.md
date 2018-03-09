@@ -11,9 +11,12 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * The `Target` and `Advanced` tabs can be ignored.
 
 #### Test Conditions for Link Type URL
-|Display Text | URL | Use Action | System Response |
-|------------ | --- | ---------- | --------------- |
-|empty        |empty| Select OK  | warning dialog: 'Please type the display text for the link'|
+|Display Text | URL | User Action | System Response Message | User Options | Result from dismissing warning dialog |
+|------------ | --- | ----------- | ----------------------- | ------------ | -------------- |
+|empty        |empty| Select OK   | 'Please type the display text for the link'| `OK` | Focus -> Display Text |
+|empty        |non-empty| Select OK   | 'Please type the display text for the link'| `OK` | Focus -> Display Text |
+|non-empty    |empty| Select OK   | 'Please type the URL for the link'| `OK` | Focus -> URL |
+
 
 
 
