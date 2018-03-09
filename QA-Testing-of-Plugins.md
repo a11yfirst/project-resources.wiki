@@ -2,12 +2,12 @@
 
 The functionality for this plugin resides mainly in the Link dialog, invoked by selecting the `Link` button in the second row of the toolbar.
 
-### Testing domain within the `Link` dialog
+### Testing domain within the Link dialog
 
 * Of the three tabs in the dialog, only the `Link` tab functionality needs to be tested.
 * Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested.
 
-### Link Type: `URL`
+### Link Type: URL
 * Invocation: Position cursor within paragraph (no selection) and select Link button
 * Initial state: Focus is placed within `Display Text`; `Link Type` defaults to `URL`
 
