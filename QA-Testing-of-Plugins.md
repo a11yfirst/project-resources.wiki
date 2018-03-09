@@ -10,6 +10,11 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested.
 
 #### Link Type: `URL`
+* Invocation: Position cursor within paragraph (no selection) and select Link button
+* Initial state: Focus is placed within `Display Text`; `Link Type` defaults to `URL`
+
+##### Conditions Matrix
+
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*      | *empty*           | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
@@ -20,6 +25,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | test         | test.org          | Select `OK` | Link is inserted in document | n/a | n/a |
 
 #### Link Type: E-mail
+* Invocation: Position cursor within paragraph (no selection) and select Link button
+* Initial state: Focus is placed within `Display Text`; select `E-mail` `Link Type`
+
 | Display Text   | E-Mail Address | User action | System response & message | User action | System response |
 | -------------- | -------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*        | *empty*        | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
