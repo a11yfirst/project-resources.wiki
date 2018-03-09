@@ -12,8 +12,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Within the `Link` tab, the user can select one of three `Link Type` options. All three need to be tested.
 
 #### Test Conditions for Link Types URL and E-mail
-| Display Text | URL or E-Mail Address | User action | System response & message | User action | System result |
-| ------------ | --------------------- | ----------- | ------------------------- | ----------- | ------------- |
+| Display Text | URL or E-Mail Address | User action | System response & message | User action | System response |
+| ------------ | --------------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*     | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | *empty*    | test.org | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | test        | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the URL/e-mail address for the link' | Dismiss dialog with `OK` | Focus: URL |
