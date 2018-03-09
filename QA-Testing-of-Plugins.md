@@ -6,8 +6,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 #### Testing domain within the `Link` dialog
 
-* Of the three tabs in the dialog, only the functionality provided by the `Link` tab needs to be tested.
-* Within the `Link` tab, all three of the options provided by the `Link Type` select box to be tested.
+* Of the three tabs in the dialog, only the `Link` tab functionality needs to be tested.
+* Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested.
 
 #### Scenarios for Link Type: `URL`
 | Display Text | URL               | User action | System response & message | User action | System response |
