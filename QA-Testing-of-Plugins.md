@@ -6,12 +6,10 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 #### Testing domain within the `Link` dialog
 
-* There are three tabs in the dialog.
-* Only the functionality provided by the `Link` tab needs to be tested.
-* The `Target` and `Advanced` tabs can be ignored.
-* Within the `Link` tab, the user can select one of three `Link Type` options. All three need to be tested.
+* Of the three tabs in the dialog, only the functionality provided by the `Link` tab needs to be tested.
+* Within the `Link` tab, all three of the options provided by the `Link Type` select box to be tested.
 
-#### URL Link Type: Test Conditions
+#### Scenarios for Link Type: `URL`
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*      | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
