@@ -10,14 +10,14 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Only the functionality provided by the `Link` tab needs to be tested.
 * The `Target` and `Advanced` tabs can be ignored.
 
-#### Test Conditions for Link Type URL
-|Display text | URL     | User action | System response & message | User action | System result |
-|------------ | ------- | ----------- | ------------------------- | ----------- | ------------- |
+#### Test Conditions for Link Types URL and E-mail
+|Display text | URL/E-mail | User action | System response & message | User action | System result |
+|------------ | ---------- | ----------- | ------------------------- | ----------- | ------------- |
 | *empty*     | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | *empty*    | test.org | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| test        | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the URL for the link' | Dismiss dialog with `OK` | Focus: URL |
-| test.org   | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus -> Display Text |
-| test.org   | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
+| test        | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the URL/e-mail address for the link' | Dismiss dialog with `OK` | Focus: URL |
+| test.org   | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL/e-mail address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus -> Display Text |
+| test.org   | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL/email address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 | test       | test.org | Select `OK` | Link is inserted in document | n/a | n/a |
 
 
