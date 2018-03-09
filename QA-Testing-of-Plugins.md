@@ -7,8 +7,15 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 #### Testing domain within the `Link` dialog
 
 * There are three tabs in the dialog.
-* We only need to test the functionality provided by the `Link` tab.
+* Only the functionality provided by the `Link` tab needs to be tested.
 * The `Target` and `Advanced` tabs can be ignored.
+
+#### Test Conditions for Link Type URL
+|Display Text | URL | Use Action | System Response |
+|------------ | --- | ---------- | --------------- |
+|empty        |empty| Select OK  | warning dialog: 'Please type the display text for the link'|
+
+
 
 #### Adding a link
 1. Position cursor within paragraph (no selection) and select Link button
