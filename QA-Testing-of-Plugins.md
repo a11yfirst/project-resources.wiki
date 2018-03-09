@@ -9,7 +9,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Of the three tabs in the dialog, only the `Link` tab functionality needs to be tested.
 * Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested.
 
-#### Scenarios for Link Type: `URL`
+#### Link Type: `URL`
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*      | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
@@ -19,7 +19,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | test.org     | test.org | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 | test         | test.org | Select `OK` | Link is inserted in document | n/a | n/a |
 
-#### E-mail Link Type: Test Conditions
+#### Link Type: E-mail
 | Display Text | E-Mail Address | User action | System response & message | User action | System response |
 | ------------ | -------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*     | *empty* | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
