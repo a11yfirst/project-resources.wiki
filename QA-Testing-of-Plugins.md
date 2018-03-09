@@ -13,7 +13,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Invocation: Position cursor within paragraph (no selection) and select Link button
 * Initial state: Focus is placed within `Display Text`; `Link Type` defaults to `URL`
 
-##### Conditions Matrix
+##### Conditions, Actions & Responses Matrix
 
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
@@ -27,6 +27,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 #### Link Type: E-mail
 * Invocation: Position cursor within paragraph (no selection) and select Link button
 * Initial state: Focus is placed within `Display Text`; select `E-mail` `Link Type`
+
+##### Conditions, Actions & Responses Matrix
 
 | Display Text   | E-Mail Address | User action | System response & message | User action | System response |
 | -------------- | -------------- | ----------- | ------------------------- | ----------- | -------------- |
