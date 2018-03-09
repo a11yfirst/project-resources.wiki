@@ -9,6 +9,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * There are three tabs in the dialog.
 * Only the functionality provided by the `Link` tab needs to be tested.
 * The `Target` and `Advanced` tabs can be ignored.
+* Within the `Link` tab, the user can select one of three `Link Type` options. All three need to be tested.
 
 #### Test Conditions for Link Types URL and E-mail
 |Display text | URL/E-mail | User action | System response & message | User action | System result |
