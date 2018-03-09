@@ -2,6 +2,14 @@
 
 ### Link Plugin
 
+The functionality for this plugin resides mainly in the Link dialog, invoked by selecting the `Link` button in the second row of the toolbar.
+
+#### Testing domain within the `Link` dialog
+
+* There are three tabs in the dialog.
+* We only need to test the functionality provided by the `Link` tab.
+* The `Target` and `Advanced` tabs can be ignored.
+
 #### Adding a link
 1. Position cursor within paragraph (no selection) and select Link button
    * Focus should be placed within `Display Text` textbox
