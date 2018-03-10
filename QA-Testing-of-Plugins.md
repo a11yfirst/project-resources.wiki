@@ -9,7 +9,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * The following sections and tables describe how to test each of these.
 
 ### Link Type: URL
-* Invocation: Position cursor within paragraph (no selection) and select Link button
+* Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; `Link Type` defaults to `URL`
 
 #### Conditions, Actions & Responses Matrix
@@ -24,7 +24,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | test         | test.org          | Select `OK` | Link is inserted in document | n/a | n/a |
 
 ### Link Type: E-mail
-* Invocation: Position cursor within paragraph (no selection) and select Link button
+* Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; select `E-mail` `Link Type`
 
 #### Conditions, Actions & Responses Matrix
