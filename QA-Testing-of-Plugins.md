@@ -5,7 +5,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 ### Testing domain within the Link dialog
 
 * Of the three tabs in the Link dialog, only the `Link` tab functionality needs to be tested.
-* Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested: `URL`, `Link to anchor in text` and `E-mail`.
+* Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested: `URL`, `Link to anchor in the text` and `E-mail`.
 * The following sections and tables describe how to test each of these.
 
 ### Link Type: URL
@@ -38,7 +38,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | `abc@test.org` | `abc@test.org` | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the email address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 | test           | `abc@test.org` | Select `OK` | Link is inserted in document | n/a | n/a |
 
-### Link Type: Link to anchor in text
+### Link Type: Link to anchor in the text
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; select `Link to anchor in text` `Link Type`
 
