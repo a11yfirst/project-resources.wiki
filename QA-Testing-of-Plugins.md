@@ -40,7 +40,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ### Link Type: Link to anchor in the text
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
-* Initial state: Focus is placed within `Display Text`; select `Link to anchor in text` `Link Type`
+* Initial state: Focus is placed within `Display Text`; select `Link to anchor in the text` `Link Type`
 
 #### Conditions, Actions & Responses Matrix
 
@@ -49,7 +49,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | *empty*      | *no anchors*      | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | *empty*      | *no selection*    | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | *empty*      | sub1a             | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| test         | *no anchors*      | Select `OK` | Warning dialog with `OK` button; 'The link will be inserted in the document, but will not link to an anchor' | Dismiss dialog with `OK` | Link is inserted in document |
+| test         | *no anchors*      | Select `OK` | Warning dialog with `OK` button; 'No anchors available in the document. The link will be inserted, but will not link to an anchor.' | Dismiss dialog with `OK` | Link is inserted in document |
 | test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `Cancel` | Focus: By Anchor Name |
 | test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `OK` | Link is inserted in document |
 | test         | sub1a             | Select `OK` | Link is inserted in document | n/a | n/a |
