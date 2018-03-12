@@ -1,18 +1,16 @@
-## Link Plugin
-
 The functionality for this plugin resides mainly in the Link dialog, invoked by selecting the `Link` button in the second row of the toolbar.
 
-### Testing domain within the Link dialog
+## Testing domain within the Link dialog
 
 * Of the three tabs in the Link dialog, only the `Link` tab functionality needs to be tested.
 * Within the `Link` tab, all three of the options provided by the `Link Type` select box need to be tested: `URL`, `Link to anchor in the text` and `E-mail`.
 * The following sections and tables describe how to test each of these.
 
-### Link Type: URL
+## Link Type: URL
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; `Link Type` defaults to `URL`
 
-#### Conditions, Actions & Responses Matrix
+### Conditions, Actions & Responses Matrix
 
 | Display Text | URL               | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
@@ -23,11 +21,11 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | test.org     | test.org          | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 | test         | test.org          | Select `OK` | Link is inserted in document | n/a | n/a |
 
-### Link Type: E-mail
+## Link Type: E-mail
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; select `E-mail` `Link Type`
 
-#### Conditions, Actions & Responses Matrix
+### Conditions, Actions & Responses Matrix
 
 | Display Text   | E-Mail Address | User action | System response & message | User action | System response |
 | -------------- | -------------- | ----------- | ------------------------- | ----------- | -------------- |
@@ -38,11 +36,11 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | `abc@test.org` | `abc@test.org` | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the email address is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 | test           | `abc@test.org` | Select `OK` | Link is inserted in document | n/a | n/a |
 
-### Link Type: Link to anchor in the text
+## Link Type: Link to anchor in the text
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; select `Link to anchor in the text` `Link Type`
 
-#### Conditions, Actions & Responses Matrix
+### Conditions, Actions & Responses Matrix
 
 | Display Text | Select an Anchor  | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
