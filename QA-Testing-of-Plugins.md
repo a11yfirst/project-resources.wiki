@@ -47,9 +47,10 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Display Text | Select an Anchor  | User action | System response & message | User action | System response |
 | ------------ | ----------------- | ----------- | ------------------------- | ----------- | -------------- |
 | *empty*      | *no anchors*      | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| *empty*      | section1          | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
-| test         | *no selection*    | Select `OK` | Warning dialog with `OK` button; 'Please type the URL for the link' | Dismiss dialog with `OK` | Focus: URL |
-| test.org     | test.org          | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
-| test.org     | test.org          | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons the URL is considered a poor choice as the display text for the link. Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
-| test         | test.org          | Select `OK` | Link is inserted in document | n/a | n/a |
+| *empty*      | *no selection*    | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| *empty*      | sub1a             | Select `OK` | Warning dialog with `OK` button; 'Please type the display text for the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| test         | *no anchors*      | Select `OK` | Warning dialog with `OK` button; 'The link will be inserted in the document, but will not link to an anchor' | Dismiss dialog with `OK` | Link is inserted in document |
+| test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `Cancel` | Focus: By Anchor Name |
+| test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `OK` | Link is inserted in document |
+| test         | sub1a             | Select `OK` | Link is inserted in document | n/a | n/a |
 
