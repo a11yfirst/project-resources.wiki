@@ -51,4 +51,6 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `Cancel` | Focus: By Anchor Name |
 | test         | *no selection*    | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'The link is not associated with an anchor. Do you want to continue?' | Select `OK` | Link is inserted in document |
 | test         | sub1a             | Select `OK` | Link is inserted in document | n/a | n/a |
+| sub1a        | sub1a             | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, in many cases the anchor name or ID may not be a good choice as the display text for the link.  Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
+| sub1a        | sub1a             | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, in many cases the anchor name or ID may not be a good choice as the display text for the link.  Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 
