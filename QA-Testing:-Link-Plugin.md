@@ -63,4 +63,4 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 | Display Text | Other fields     | User action | System response & message | User action | System response |
 | ------------ | ---------------- | ----------- | ------------------------- | ----------- | -------------- |
-| click | *not applicable* | Select `OK` | Warning dialog with `OK` button; 'Please replace "click" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| click | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "click" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
