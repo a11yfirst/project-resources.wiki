@@ -72,4 +72,6 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Here? | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "Here?" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
 | Link to more information | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please remove "Link to" from the display text' | Dismiss dialog with `OK` | Focus: Display Text |
 | Link for more information | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please remove "Link" from the display text' | Dismiss dialog with `OK` | Focus: Display Text |
+| http://somewhere.org | *empty* or *any text* | Select `OK` | Confirm dialog with `OK` button; 'For accessibility reasons the URL is considered a poor choice as the display text for the link.\n\nAre you sure you want to continue?',' | Select  `Cancel` | Focus: Display Text |
+| https://somewhere.org | *empty* or *any text* | Select `OK` | Confirm dialog with `OK` button; 'For accessibility reasons the URL is considered a poor choice as the display text for the link.\n\nAre you sure you want to continue?',' | Select `OK` | Link is inserted in document |
 
