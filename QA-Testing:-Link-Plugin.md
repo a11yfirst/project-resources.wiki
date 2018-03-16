@@ -64,3 +64,12 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Display Text | Other fields     | User action | System response & message | User action | System response |
 | ------------ | ---------------- | ----------- | ------------------------- | ----------- | -------------- |
 | click | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "click" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| Click! | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "Click!" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| Click Here. | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "Click Here." with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| add | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "add" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| download, | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "download," with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| go to | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "go to" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| Here? | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please replace "Here?" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
+| Link to more information | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please remove "Link to" from the display text' | Dismiss dialog with `OK` | Focus: Display Text |
+| Link for more information | *empty* or *any text* | Select `OK` | Warning dialog with `OK` button; 'Please remove "Link" from the display text' | Dismiss dialog with `OK` | Focus: Display Text |
+
