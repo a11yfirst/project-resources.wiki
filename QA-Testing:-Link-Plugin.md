@@ -55,3 +55,12 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | sub1a        | sub1a             | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, in many cases the anchor name or ID may not be a good choice as the display text for the link.  Are you sure you want to continue?' | Select `Cancel` | Focus: Display Text |
 | sub1a        | sub1a             | Select `OK` | Confirmation dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, in many cases the anchor name or ID may not be a good choice as the display text for the link.  Are you sure you want to continue?' | Select `OK` | Link is inserted in document |
 
+## Link Type: Any
+* Invocation: Position cursor within paragraph (no selection) and select `Link` button
+* Initial state: Focus is placed within `Display Text`; select any `Link Type`
+
+### Conditions, Actions & Responses Matrix
+
+| Display Text | Other fields     | User action | System response & message | User action | System response |
+| ------------ | ---------------- | ----------- | ------------------------- | ----------- | -------------- |
+| click | *not applicable* | Select `OK` | Warning dialog with `OK` button; 'Please replace "click" with text that describes the target of the link' | Dismiss dialog with `OK` | Focus: Display Text |
