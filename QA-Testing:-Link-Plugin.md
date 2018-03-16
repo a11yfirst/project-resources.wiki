@@ -59,6 +59,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 * Invocation: Position cursor within paragraph (no selection) and select `Link` button
 * Initial state: Focus is placed within `Display Text`; select any `Link Type`
 
+Note: The following table is not an exhaustive list of all possible string matches, but does provide examples of the main types of strings considered invalid when used as, or at the beginning of the display text.
+
 ### Conditions, Actions & Responses Matrix
 
 | Display Text | Other fields     | User action | System response & message | User action | System response |
