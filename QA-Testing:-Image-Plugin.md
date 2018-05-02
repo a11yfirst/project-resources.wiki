@@ -19,3 +19,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `OK` | Image is inserted without long description information |
 | Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `Cancel` | Focus: Before (radio button) |
 | Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `OK` | Image is inserted without long description information |
+
+## Messages
+
+| ID       | Message   |
+| -------- | --------- |
+| #1       | Text alternative should succinctly describe the image content. |
