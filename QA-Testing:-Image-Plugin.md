@@ -28,7 +28,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | LENGTH   | Text alternative is `n` characters, which is longer than the recommended maximum length of 100 characters. Are you sure you want to continue? |
 | PREFIX   | The text alternative should succinctly describe the content of the image. |
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the text alternative. |
-| WORD     | Please remove `word` from the text alternative. |
+| WORD     | Please remove `'word'` from the text alternative. |
 | BYTES    | Please do not include the size of the image in the text alternative. |
 | COMPLEX  | For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue? |
 | LOCATION | For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document relative to the image. Are you sure you want to continue? |
