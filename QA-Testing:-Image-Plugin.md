@@ -12,13 +12,13 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Simple/Complex     | *empty*   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + EMPTY msg | Select `OK`    | Focus: Text Alternative |
 | Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons + LENGTH msg | Select `OK`    | Insert image into page |
 | Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons + LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative contains a file extension (e.g. .tif, .gif, .png...)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX msg + FILEEXT msg | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative starts with a specific word  (e.g. image, photo, spacer, separator..)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button; 'Please remove `word` from the text alternative' | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button; 'Please don't include the size of the image in the text alternative' | Select `OK`    | Focus: Text Alternative |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `Cancel` | Focus: Document includes long description |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `OK` | Image is inserted without long description information |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `Cancel` | Focus: Before (radio button) |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons; 'For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document that provides a detailed description of the image. Are you sure you want to continue?' | Select `OK` | Image is inserted without long description information |
+| Simple/Complex     | text alternative contains a file extension (e.g. .tif, .gif, .png...)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
+| Simple/Complex     | text alternative starts with a specific word  (e.g. image, photo, spacer, separator..)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
+| Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
+| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
+| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + COMPLEX msg | Select `OK` | Image is inserted without long description information |
+| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + LOCATION msg | Select `Cancel` | Focus: Before (radio button) |
+| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + LOCATION msg | Select `OK` | Image is inserted without long description information |
 
 ## Messages
 
@@ -26,7 +26,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | -------- | --------- |
 | EMPTY    | Please type the text alternative for the image |
 | LENGTH   | Text alternative is `n` characters, which is longer than the recommended maximum length of 100 characters. Are you sure you want to continue? |
-| DESCRIBE | The text alternative should succinctly describe the image content. |
+| PREFIX   | The text alternative should succinctly describe the image content. |
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the text alternative. |
-| EXTRA    | Please remove `word` from the text alternative. |
-| SIZE     | Please do not include the size of the image in the text alternative. |
+| WORD     | Please remove `word` from the text alternative. |
+| BYTES    | Please do not include the size of the image in the text alternative. |
+| COMPLEX  | For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue? |
+| LOCATION | For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document that provides a detailed description of the image. Are you sure you want to continue? |
