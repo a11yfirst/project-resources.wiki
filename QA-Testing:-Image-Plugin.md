@@ -26,7 +26,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | -------- | --------- |
 | EMPTY    | Please type the text alternative for the image |
 | LENGTH   | Text alternative is `n` characters, which is longer than the recommended maximum length of 100 characters. Are you sure you want to continue? |
-| PREFIX   | The text alternative should succinctly describe the image content. |
+| PREFIX   | The text alternative should succinctly describe the content of the image. |
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the text alternative. |
 | WORD     | Please remove `word` from the text alternative. |
 | BYTES    | Please do not include the size of the image in the text alternative. |
