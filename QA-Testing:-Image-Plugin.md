@@ -9,16 +9,16 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 | Image Type | Text Alt. | Incl. long desc. | Location of long desc. | User action | System response & message | User action | System response |
 | ---------- | --------- | ---------------- | ---------------------- | ----------- | ------------------------- | ----------- | --------------- |
-| Simple/Complex     | *empty*   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + EMPTY msg | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons + LENGTH msg | Select `OK`    | Insert image into page |
-| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons + LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative contains a file extension (e.g. .tif, .gif, .png...)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative starts with a specific word  (e.g. image, photo, spacer, separator..)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button + PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + COMPLEX msg | Select `OK` | Image is inserted without long description information |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + LOCATION msg | Select `Cancel` | Focus: Before (radio button) |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons + LOCATION msg | Select `OK` | Image is inserted without long description information |
+| Simple/Complex     | *empty*   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / EMPTY msg | Select `OK`    | Focus: Text Alternative |
+| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
+| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
+| Simple/Complex     | text alternative contains a file extension (e.g. .tif, .gif, .png...)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
+| Simple/Complex     | text alternative starts with a specific word  (e.g. image, photo, spacer, separator..)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
+| Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
+| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
+| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `OK` | Image is inserted without long description information |
+| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / LOCATION msg | Select `Cancel` | Focus: Before (radio button) |
+| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / LOCATION msg | Select `OK` | Image is inserted without long description information |
 
 ## Messages
 
