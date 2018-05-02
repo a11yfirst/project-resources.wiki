@@ -24,4 +24,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 | ID       | Message   |
 | -------- | --------- |
-| #1       | Text alternative should succinctly describe the image content. |
+| #1       | Please type the text alternative for the image |
+| #2       | Text alternative is `n` characters, which is longer than the recommended maximum length of 100 characters. Are you sure you want to continue? |
+| #3       | The text alternative should succinctly describe the image content. |
+| #3a      | Please remove the filename with the extension `'.xyz'` from the text alternative. |
+| #3b      | Please remove `word` from the text alternative. |
+| #3c      | Please do not include the size of the image in the text alternative. |
