@@ -17,8 +17,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
 | Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
 | Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `OK` | Image is inserted without long description information |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / LOCATION msg | Select `Cancel` | Focus: Before (radio button) |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / LOCATION msg | Select `OK` | Image is inserted without long description information |
+| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` button / LOCATION msg | Select `OK` | Focus: Before (radio button) |
 
 ## Messages
 
@@ -31,4 +30,4 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | WORD     | Please remove `'word'` from the text alternative. |
 | BYTES    | Please do not include the size of the image in the text alternative. |
 | COMPLEX  | For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue? |
-| LOCATION | For accessibility reasons, a complex image must be accompanied by information on the location of the long description within the document relative to the image. Are you sure you want to continue? |
+| LOCATION | Please select the location of the long description within the document relative to the image. |
