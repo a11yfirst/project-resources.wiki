@@ -29,5 +29,5 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the text alternative. |
 | WORD     | Please remove `'word'` from the text alternative. |
 | BYTES    | Please do not include the size of the image in the text alternative. |
-| COMPLEX  | For accessibility reasons, a complex image must be accompanied by content within the document that provides a detailed description of the image. Are you sure you want to continue? |
+| COMPLEX  | A complex image must include a long description within the document. If there is no long description, the image type will be changed to 'Simple'. [Paragraph break] Are you sure you want to continue? |
 | LOCATION | Please select the location of the long description within the document relative to the image. |
