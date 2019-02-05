@@ -10,8 +10,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Condition                | User action | System response & message | User action | System response |
 | ---------                | ----------- | ------------------------- | ----------- | --------------- |
 | alt. text *empty*        | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
-| alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
+| alt. text *empty* && alt. text not required checkbox is checked | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
 | alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
+| alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
 | alt. text contains file ext. (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
 | alt. text starts with a redundant word  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
 | alt. text ends with a size-related word  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
