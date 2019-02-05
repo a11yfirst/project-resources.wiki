@@ -7,17 +7,17 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ### Conditions, Actions & Responses Matrix
 
-| Image Type | Text Alt. | Incl. long desc. | Location of long desc. | User action | System response & message | User action | System response |
-| ---------- | --------- | ---------------- | ---------------------- | ----------- | ------------------------- | ----------- | --------------- |
-| Simple/Complex     | *empty*   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / EMPTY msg | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
-| Simple/Complex     | length > 100   | n/a              | n/a                    | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative contains a file extension (e.g. .tif, .gif, .png...)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative starts with a specific word  (e.g. image, photo, spacer, separator..)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
-| Simple/Complex     | text alternative ends with a specific word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
+| Condition                | User action | System response & message | User action | System response |
+| --------- | ---------------- | ---------------------- | ----------- | ------------------------- | ----------- | --------------- |
+| alt. text *empty*        | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
+| alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
+| alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
+| alt. text contains file ext. (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
+| alt. text starts with a redundant word  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
+| alt. text ends with a size-related word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
+| flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
 | Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `OK` | Image is inserted without long description information |
-| Complex    | flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` button / LOCATION msg | Select `OK` | Focus: Before (radio button) |
+| flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` button / LOCATION msg | Select `OK` | Focus: Before (radio button) |
 
 ## Messages
 
