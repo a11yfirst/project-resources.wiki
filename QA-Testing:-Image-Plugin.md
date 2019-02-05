@@ -8,16 +8,13 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 ### Conditions, Actions & Responses Matrix
 
 | Condition                | User action | System response & message | User action | System response |
-| --------- | ---------------- | ---------------------- | ----------- | ------------------------- | ----------- | --------------- |
+| ---------                | ----------- | ------------------------- | ----------- | --------------- |
 | alt. text *empty*        | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
 | alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Insert image into page |
 | alt. text length > 100   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Text Alternative |
 | alt. text contains file ext. (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Text Alternative |
 | alt. text starts with a redundant word  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Text Alternative |
-| alt. text ends with a size-related word  (e.g. bytes)   | n/a              | n/a                    | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
-| flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `Cancel` | Focus: Document includes long description |
-| Complex    | flowchart of manufacturing process  | *not checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` and `Cancel` buttons / COMPLEX msg | Select `OK` | Image is inserted without long description information |
-| flowchart of manufacturing process  | *checked*    | *not specified*        | Select `OK` | Warning dialog with `OK` button / LOCATION msg | Select `OK` | Focus: Before (radio button) |
+| alt. text ends with a size-related word  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Text Alternative |
 
 ## Messages
 
