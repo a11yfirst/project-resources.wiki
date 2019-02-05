@@ -20,6 +20,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ## Messages
 
+### Note: These messages are not up-to-date, but are similar to the current messages.
+
 | ID       | Message   |
 | -------- | --------- |
 | EMPTY    | Please type the text alternative for the image |
@@ -28,5 +30,3 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the text alternative. |
 | WORD     | Please remove `'word'` from the text alternative. |
 | BYTES    | Please do not include the size of the image in the text alternative. |
-| COMPLEX  | A complex image must include a long description within the document. If there is no long description, the image type will be changed to 'Simple'. [Paragraph break] Are you sure you want to continue? |
-| LOCATION | Please select the location of the long description within the document relative to the image. |
