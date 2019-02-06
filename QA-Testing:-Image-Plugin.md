@@ -39,6 +39,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ## Testing Long Description Options
 
+Testing if long description information is being addd to the ALT attribute and the dialog is correctly identifying the additional content and updating the select box in the dialog.
+
 * Select Box: adjacent detailed description in document
 
 ### Conditions
