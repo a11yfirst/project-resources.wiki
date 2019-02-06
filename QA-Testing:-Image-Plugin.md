@@ -41,4 +41,11 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 * Select Box: adjacent detailed description in document
 
- 
+### Conditions
+
+* URL field has valid image reference
+* Alternative text field has valid alternative text
+
+| Condition                | User action | System response & message | User action | System response |
+| ---------                | ----------- | ------------------------- | ----------- | --------------- |
+| Select: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select: before 
