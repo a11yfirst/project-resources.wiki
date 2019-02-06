@@ -51,4 +51,6 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | Select Box: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select Box: before 
 | Select Box: none   | Select `after` option then `OK` | dialog closes | open dialog on same image | Select Box: after 
 | Select Box: none   | Select `both` option then `OK` | dialog closes | open dialog on same image | Select Box: both 
+| Select Box: before   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
+| Select Box: after   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
 | Select Box: both   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
