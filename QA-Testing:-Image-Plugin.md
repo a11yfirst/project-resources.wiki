@@ -48,4 +48,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 | Condition                | User action | System response & message | User action | System response |
 | ---------                | ----------- | ------------------------- | ----------- | --------------- |
-| Select: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select: before 
+| Select Box: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select Box: before 
+| Select Box: none   | Select `after` option then `OK` | dialog closes | open dialog on same image | Select Box: after 
+| Select Box: none   | Select `both` option then `OK` | dialog closes | open dialog on same image | Select Box: both 
+| Select Box: both   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
