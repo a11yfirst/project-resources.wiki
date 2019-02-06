@@ -19,9 +19,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
 | url empty  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
 
-## Messages
+### Messages
 
-### Note: These messages are not up-to-date, but are similar to the current messages.
+*Note: These messages are not up-to-date, but are similar to the current messages.*
 
 | ID       | Message   |
 | -------- | --------- |
