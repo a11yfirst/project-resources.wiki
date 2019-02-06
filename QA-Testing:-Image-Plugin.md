@@ -20,7 +20,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
 | url empty  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
 | alt. text empty  | none | Checkbox is enabled         | none    |  |
-| alt. text has content  | none | Checkbox is disabled         | none    |  |
+| alt. text has content  | none | Checkbox is disabled and unchecked  | none    |  |
 
 ### Messages
 
