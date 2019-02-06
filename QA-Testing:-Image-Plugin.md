@@ -17,6 +17,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text contains `file ext.` (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text starts with a `redundant word`  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
+| url empty  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
 
 ## Messages
 
@@ -30,3 +31,4 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the alternative text. |
 | WORD     | Please remove `'word'` from the alternative text. |
 | BYTES    | Please do not include the size of the image in the alternative text. |
+| SOURCE   | Please provide the URL for the image |
