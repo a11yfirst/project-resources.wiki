@@ -35,3 +35,10 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | WORD     | Please remove `'word'` from the alternative text. |
 | BYTES    | Please do not include the size of the image in the alternative text. |
 | SOURCE   | Please provide the URL for the image |
+
+
+## Testing Long Description Options
+
+* Select Box: adjacent detailed description in document
+
+ 
