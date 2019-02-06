@@ -2,8 +2,9 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ## Testing domain within the Image Properties dialog
 
-* Image Type
-* Accessible Description
+* URL
+* Alternative Text
+* Checkbox: Image does not require alt. text
 
 ### Conditions, Actions & Responses Matrix
 
