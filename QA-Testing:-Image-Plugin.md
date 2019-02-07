@@ -18,8 +18,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text contains `file ext.` (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text starts with a `redundant word`  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
-| url empty  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
-| alt. text empty  | none | Checkbox is enabled         | none    |  |
+| url `empty`  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
+| alt. text `empty` || `only whitespace`  | none | Checkbox is enabled         | none    |  |
 | alt. text has content  | none | Checkbox is disabled and unchecked  | none    |  |
 
 ### Messages
