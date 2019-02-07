@@ -39,20 +39,20 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ## Testing Long Description Options
 
-Testing if long description information is being addd to the ALT attribute and the dialog is correctly identifying the additional content and updating the select box in the dialog.
+Testing if long description information is being added to the IMG ALT attribute and the dialog is correctly identifying the additional ALT content and updating the select box accordingly.
 
-* Select Box: adjacent detailed description in document
+* Select box label (paraphrased): Adjacent detailed description in document
 
-### Conditions
+### Preconditions
 
 * URL field has valid image reference
 * Alternative text field has valid alternative text
 
 | Condition                | User action | System response & message | User action | System response |
 | ---------                | ----------- | ------------------------- | ----------- | --------------- |
-| Select Box: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select Box: before 
-| Select Box: none   | Select `after` option then `OK` | dialog closes | open dialog on same image | Select Box: after 
-| Select Box: none   | Select `both` option then `OK` | dialog closes | open dialog on same image | Select Box: both 
-| Select Box: before   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
-| Select Box: after   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
-| Select Box: both   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
+| Select box: none   | Select `before` option then `OK` | dialog closes | open dialog on same image | Select Box: before 
+| Select box: none   | Select `after` option then `OK` | dialog closes | open dialog on same image | Select Box: after 
+| Select box: none   | Select `both` option then `OK` | dialog closes | open dialog on same image | Select Box: both 
+| Select box: before   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
+| Select box: after   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
+| Select box: both   | Select `none` option then `OK` | dialog closes | open dialog on same image | Select Box: none 
