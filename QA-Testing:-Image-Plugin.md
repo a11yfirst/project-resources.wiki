@@ -25,7 +25,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 ### Messages
 
-**Note: The message values below are neither exact nor up-to-date, but paraphrase the current messages.**
+**Note: The message values below are neither exact nor up-to-date, but paraphrase the actual messages.**
 
 | ID       | Message   |
 | -------- | --------- |
