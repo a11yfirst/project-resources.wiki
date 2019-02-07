@@ -10,8 +10,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 
 | Condition                | User action | System response & message | User action | System response |
 | ---------                | ----------- | ------------------------- | ----------- | --------------- |
-| alt. text `empty` && not required checkbox `not checked` | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
-| alt. text `empty` && not required checkbox `checked`     | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / EMPTY msg         | Select `Cancel`    | Focus: Alternative Text |
+| alt. text `empty` AND not required checkbox `not checked` | Select `OK` | Warning dialog with `OK` button / EMPTY msg         | Select `OK`    | Focus: Alternative Text |
+| alt. text `empty` AND not required checkbox `checked`     | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / EMPTY msg         | Select `Cancel`    | Focus: Alternative Text |
 | alt. text `empty` && not required checkbox `checked`     | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / EMPTY msg         | Select `OK`    | Image inserted in document |
 | alt. text `length > 100`   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Alternative Text |
 | alt. text `length > 100`   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Image inserted in document |
@@ -19,7 +19,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text starts with a `redundant word`  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
 | url `empty`  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
-| alt. text `empty` || `only whitespace`  | none | Checkbox is enabled         | none    |  |
+| alt. text `empty` OR `only whitespace`  | none | Checkbox is enabled         | none    |  |
 | alt. text has content  | none | Checkbox is disabled and unchecked  | none    |  |
 
 ### Messages
