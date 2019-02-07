@@ -17,8 +17,8 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text `length > 100`   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Image inserted in document |
 | alt. text `starts with redundant phrase`  ('image of', 'graphic of') | Select `OK` | Warning dialog with `OK` button / PREFIX + PHRASE msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text `is equal to a common nondescriptive  word`  (image, photo, spacer, separator, nbsp) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Alternative Text |
-| alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
-| alt. text contains `file ext.` (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Alternative Text |
+| alt. text `ends with a size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
+| alt. text `contains file ext.` (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Alternative Text |
 | url `empty`  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
 | alt. text `empty` OR `only contains whitespace` | none | Checkbox is enabled | none    |  |
 | alt. text has content | none | Checkbox is disabled and unchecked | none    |  |
