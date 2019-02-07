@@ -45,8 +45,8 @@ Testing if long description information is being added to the IMG ALT attribute 
 
 ### Preconditions
 
-* URL field has valid image reference
-* Alternative text field has valid alternative text
+* URL field validated
+* Alternative text field validated
 
 | Condition                | User action | System response & message | User action | System response |
 | ---------                | ----------- | ------------------------- | ----------- | --------------- |
