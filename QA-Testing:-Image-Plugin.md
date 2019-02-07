@@ -16,7 +16,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | alt. text `length > 100`   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `Cancel`    | Focus: Alternative Text |
 | alt. text `length > 100`   | Select `OK` | Confirm dialog with `OK` and `Cancel` buttons / LENGTH msg | Select `OK`    | Image inserted in document |
 | alt. text contains `file ext.` (e.g. .tif, .gif, .png...) | Select `OK` | Warning dialog with `OK` button / PREFIX + FILEEXT msgs | Select `OK`    | Focus: Alternative Text |
-| alt. text starts with a `redundant word`  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + WORD msgs | Select `OK`    | Focus: Alternative Text |
+| alt. text `is equal to` a common nondescriptive  word  (e.g. image, photo, spacer, separator..) | Select `OK` | Warning dialog with `OK` button / PREFIX + NONDESC msgs | Select `OK`    | Focus: Alternative Text |
 | alt. text ends with a `size-related word`  (e.g. bytes) | Select `OK` | Warning dialog with `OK` button / PREFIX + BYTES msgs | Select `OK`    | Focus: Alternative Text |
 | url `empty`  | Select `OK` | Warning dialog with `OK` button / SOURCE msg         | Select `OK`    | Focus: URL |
 | alt. text `empty` OR `only contains whitespace` | none | Checkbox is enabled | none    |  |
@@ -32,7 +32,7 @@ The functionality for this plugin resides mainly in the Link dialog, invoked by 
 | LENGTH   | The alternative text is `n` characters, which is longer than the recommended maximum length of 100 characters. Are you sure you want to continue? |
 | PREFIX   | The alternative text should succinctly describe the content of the image. |
 | FILEEXT  | Please remove the filename with the extension `'.xyz'` from the alternative text. |
-| WORD     | Please remove `'word'` from the alternative text. |
+| NONDESC  | Please replace `'word'` with descriptive alternative text. |
 | BYTES    | Please do not include the size of the image in the alternative text. |
 | SOURCE   | Please provide the URL for the image |
 
