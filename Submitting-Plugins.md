@@ -8,7 +8,9 @@
         * Adding new classes
 
 1. `separator.js` in `a11ystylescombo`
-   * Additional functionality to existing componenents
+   * Additional functionality needed for existing componenents (namely `richcombo`
+     and `listblock`)
+   * Will submit a pull request for adding the `addSeparator` method to each component
 
 1. `override.js` in `a11yheading`
    * Issue resolved by CKSource updates to `button/plugin.js` code
