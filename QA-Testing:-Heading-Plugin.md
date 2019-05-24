@@ -6,7 +6,7 @@ Determining which heading levels are available at any point within the document
 
 The original algorithm was based on finding the heading that precedes the current insertion point (CIP), if such heading exists. The variable used for storing the tag name of that heading was named `lastHeading`, and its value is `null` when there are no previous headings.
 
-The new algorithm is based on the recognition that looking ahead from the CIP to the next heading, if it exists, could prevent enabling the insertion of headings with levels that would create an out-of-sequence (OOS) situation.
+The new algorithm is based on the recognition that looking ahead from the CIP to the next heading, if it exists, could prevent enabling the insertion of a heading level that would create an out-of-sequence (OOS) situation.
 
 #### Old algorithm
 For example, if the CIP is between an `h3` and an `h4`, the old algorithm, which took into account only the previous heading, would have allowed headings ranging from the top-most level in the configuration (based on `startIndex` -- see below), which, for this example, let us assume is an `h2`, down to the heading that is one level below the previous heading.
