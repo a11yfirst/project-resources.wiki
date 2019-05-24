@@ -16,6 +16,20 @@ Thus, the available headings list (AHL) would be `['h2', 'h3', 'h4']`. However, 
 #### New algorithm
 Continuing with the example described above, by determining that the next heading is an `h4`, the new algorithm excludes headings above the level of the previous heading. The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
 
-### vars `startIndex` and `endIndex`
+### Examining the code in `a11yheading/plugin.js`
 
-### vars `indexPrev` and `indexNext`
+It is important to understand the following variables and how they are used.
+
+#### `headingTags`
+
+This is an array of heading tag names based on the `a11yheading` configuration. For example, if the configuration specifies headings `h1` through `h6`, the `headingTags` array would have the value
+
+`['h1','h2','h3','h4','h5','h6']`
+
+#### `indexPrev` and `indexNext`
+
+If there is a `prevHeading` and it is in the 
+
+
+#### `startIndex` and `endIndex`
+
