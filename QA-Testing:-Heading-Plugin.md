@@ -33,3 +33,6 @@ If there is a `prevHeading` and it is in the
 
 #### `startIndex` and `endIndex`
 
+### Unresolved issues
+
+1. What if the CIP is placed before an `h1`, and `config.allow_only_one_h1 === true`?
