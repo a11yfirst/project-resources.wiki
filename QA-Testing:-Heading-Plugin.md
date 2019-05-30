@@ -40,7 +40,7 @@ Continuing with the example described above, by determining that the next headin
 
 ### Do we need to take into account all of the above situations?
 
-It seems that we do need to distinguish between the CIP being on a heading or not? To see why that is, consider the difference between the following two example situations:
+It seems that we do need to distinguish between the CIP being on a heading or not. To see why that is, consider the difference between the following two example situations:
 
 1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is h3 and the CIP/NH is h4, changing the h4 to an h2 is disallowed.
 
