@@ -16,6 +16,28 @@ Thus, the available headings list (AHL) would be `['h2', 'h3', 'h4']`. However, 
 #### New algorithm
 Continuing with the example described above, by determining that the next heading is an `h4`, the new algorithm excludes headings above the level of the previous heading. The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
 
+### Enumeration of possible situations regarding headings
+
+1. CIP is not on a heading
+
+   * No headings exist in the document
+
+   * CIP is before the first heading (i.e. there is no previous heading)
+
+   * CIP is after the last heading (i.e. there is no next heading)
+
+   * CIP is between two headings (i.e. there is both a previous and next heading)
+
+1. CIP is on a heading
+
+   * It's the only heading (i.e. there is no previous or next heading)
+
+   * It's the first heading (i.e. there is no previous heading, there may be a next heading)
+
+   * It's the last heading (i.e. there is no next heading, there may be a previous heading)
+
+   * It's neither the first or last heading (i.e. there is both a previous and next heading)
+
 ### Examining the code in `a11yheading/plugin.js`
 
 It is important to understand the following variables and how they are used.
