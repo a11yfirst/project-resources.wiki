@@ -20,7 +20,7 @@ Continuing with the example described above, by determining that the next headin
 
 1. CIP is not on a heading
 
-   * No headings exist in the document (i.e. there is neither a previous or next heading)
+   * No headings exist in the document (i.e. there is no previous or next heading)
 
    * CIP is before the first heading (i.e. there is no previous heading)
 
