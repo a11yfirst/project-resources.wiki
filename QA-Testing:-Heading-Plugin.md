@@ -42,9 +42,9 @@ Continuing with the example described above, by determining that the next headin
 
 It seems that we do need to distinguish between the CIP being on a heading or not. To see why that is, consider the difference between the following two example situations:
 
-1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is h3 and the CIP/NH is h4, changing the h4 to an h2 is disallowed.
+1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is h3 and the CIP/NH is h4, changing the h4 to an h2 is disallowed. The allowed heading levels for the CIP/NH are ['h3','h4'].
 
-2. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading. In the case where PH is h3, the CIP/CH is h4 and NH is h3, then it would be less restrictive to allow the CIP/CH to change the h4 to an h2.
+2. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading, the algorithm becomes less restrictive. In the case where PH is h3, the CIP/CH is h4 and NH is h3, then it would allow the CIP/CH to change the h4 to an h2. The allowed heading levels for the CIP/CH are ['h2','h3','h4']
 
 ### Examining the code in `a11yheading/plugin.js`
 
