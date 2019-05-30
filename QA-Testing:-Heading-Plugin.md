@@ -4,7 +4,7 @@ Determining which heading levels are available at any point within the document
 
 ### Overview
 
-The original algorithm was based on finding the previous heading (PH) relative to the current insertion point (CIP), if such heading exists. The variable used for storing the tag name of that heading was named `lastHeading`, and its value is `null` when there are no previous headings.
+The original algorithm was based on finding the previous heading (PH) relative to the current insertion point (CIP), if such heading exists. The variable used for storing the tag name of that heading was named `lastHeading`, and its value is `null` when there is no previous heading.
 
 The new algorithm is based on the recognition that looking ahead from the CIP to the next heading (NH), if it exists, could prevent enabling the insertion of a heading level that would create an out-of-sequence (OOS) situation. In the new algorithm, the `lastHeading` variable name was changed to `previousHeading` and a new variable named `nextHeading` was created.
 
