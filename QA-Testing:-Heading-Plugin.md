@@ -6,15 +6,15 @@ Determining which heading levels are available at any point within the document
 
 The original algorithm was based on finding the heading that precedes the current insertion point (CIP), if such heading exists. The variable used for storing the tag name of that heading was named `lastHeading`, and its value is `null` when there are no previous headings.
 
-The new algorithm is based on the recognition that looking ahead from the CIP to the next heading, if it exists, could prevent enabling the insertion of a heading level that would create an out-of-sequence (OOS) situation.
+The new algorithm is based on the recognition that looking ahead from the CIP to the next heading (NH), if it exists, could prevent enabling the insertion of a heading level that would create an out-of-sequence (OOS) situation. The last heading label was changed to previous heading (PH).
 
 #### Old algorithm
-For example, if the CIP is between an `h3` and an `h4`, the old algorithm, which took into account only the previous heading, would have allowed headings ranging from the top-most level in the configuration (based on `startIndex` -- see below), which, for this example, let us assume is an `h2`, down to the heading that is one level below the previous heading.
+For example, if the CIP is between an `h3` and an `h4`, the old algorithm, which took into account only the previous heading (PH), would have allowed headings ranging from the top-most level in the configuration (based on `startIndex` -- see below), which, for this example, let us assume is an `h2`, down to the heading that is one level below the previous heading.
 
 Thus, the available headings list (AHL) would be `['h2', 'h3', 'h4']`. However, if an `h2` heading is inserted between the `h3` and `h4`, this creates an OOS situation, due to the gap between the `h2` and the `h4`.
 
 #### New algorithm
-Continuing with the example described above, by determining that the next heading is an `h4`, the new algorithm excludes headings above the level of the previous heading. The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
+Continuing with the example described above, by determining that the next heading (NH) is an `h4`, the new algorithm excludes headings above the level of the previous heading (PH). The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
 
 ### Enumeration of possible situations for CIP in relation to headings
 
@@ -42,9 +42,9 @@ Continuing with the example described above, by determining that the next headin
 
 It seems that we do need to distinguish between the CIP being on a heading or not. To see why that is, consider the difference between the following two example situations:
 
-1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is `h3` and the CIP/NH is `h4`, changing the `h4` to an `h2` is disallowed. The allowed heading levels for the CIP/NH are `['h3','h4']`.
+1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is `h3` and the CIP/NH is `h4`, changing the `h4` to an `h2` is disallowed. In this case, the AHL for the CIP/NH is `['h3','h4']`.
 
-2. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading, the algorithm becomes less restrictive. In the case where PH is `h3`, the CIP/CH is `h4` and NH is `h3`, then it would allow changing the CIP/CH from `h4` to `h2`. The allowed heading levels for the CIP/CH are `['h2','h3','h4']`.
+2. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading, the algorithm becomes less restrictive. In the case where PH is `h3`, the CIP/CH is `h4` and NH is `h3`, then it would allow changing the CIP/CH from `h4` to `h2`. In this case, the AHL for the CIP/CH is `['h2','h3','h4']`.
 
 ### Examining the code in `a11yheading/plugin.js`
 
