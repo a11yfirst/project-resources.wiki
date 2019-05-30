@@ -14,7 +14,7 @@ For example, if the CIP is between an `h3` and an `h4`, the old algorithm, which
 Thus, the available headings list (AHL) would be `['h2', 'h3', 'h4']`. However, if an `h2` heading is inserted between the `h3` and `h4`, this creates an OOS situation, due to the gap between the (new) `h2` and the `h4`.
 
 #### New algorithm
-Continuing with the example described above, by determining that the next heading (NH) is an `h4`, the new algorithm excludes headings above the level of the previous heading (PH). The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
+Continuing with the example of the CIP being between an `h3` and an `h4`, by determining that the next heading (NH) is an `h4`, the new algorithm excludes headings above the level of the previous heading (PH). The AHL it returns is `['h3', 'h4']` and the OOS situation is avoided.
 
 ### Enumeration of possible situations for CIP in relation to headings
 
