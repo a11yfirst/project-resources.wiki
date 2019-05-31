@@ -44,7 +44,15 @@ It seems that we do need to distinguish between the CIP being on a heading or no
 
 1. With the current (new) algorithm, which does not distinguish between the CIP being on a heading or not, when the CIP is on a heading, the algorithm considers the next heading to be the heading on which the CIP currently rests. In the case where the PH is `h3` and the CIP/NH is `h4`, changing the `h4` to an `h2` is disallowed. In this case, the AHL for the CIP/NH is `['h3', 'h4']`.
 
-2. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading, the algorithm becomes less restrictive. In the case where PH is `h3`, the CIP/CH is `h4` and NH is `h3`, then it would allow changing the CIP/CH from `h4` to `h2`. In this case, the AHL for the CIP/CH is `['h2', 'h3', 'h4']`.
+1. If the algorithm where changed such that when the CIP is on a heading, it would find the next heading after the current CIP heading, the algorithm becomes less restrictive. In the case where PH is `h3`, the CIP/CH is `h4` and NH is `h3`, then it would allow changing the CIP/CH from `h4` to `h2`. In this case, the AHL for the CIP/CH is `['h2', 'h3', 'h4']`.
+
+### Hypothesis
+
+By modifying the algorithm (i.e. the first algorithm that was based on both `prevHeading` and `nextHeading`) to always find `nextHeading` beyond the `selectedElement` (based on CIP), even when the CIP is on a heading, it makes it irrelevant whether the `selectedElement` is a heading or not.
+
+Thus, the hypotheses, which needs further testing, is: The `allowedHeadings`, when based on both `prevHeading` and `nextHeading`, are the same, regardless of whether the `selectedElement` is a heading or not.
+
+In other words, determining which heading levels I can insert between two headings is the same as determining the heading levels that are available for a heading that is between those same two headings.
 
 ### Examining the code in `a11yheading/plugin.js`
 
