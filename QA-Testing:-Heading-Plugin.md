@@ -30,13 +30,13 @@ Continuing with the example of the CIP being between an `h3` and an `h4`, by det
 
 1. CIP is on a heading
 
-   * It's the only heading (i.e. there is no previous or next heading)
+   * It's the only heading (n = 1) (i.e. there is no previous or next heading)
 
-   * It's the first heading (i.e. there is no previous heading, there may be a next heading)
+   * It's the first heading of n > 1 (i.e. there is no previous heading, there is a next heading)
 
-   * It's the last heading (i.e. there is no next heading, there may be a previous heading)
+   * It's the last heading of n > 1 (i.e. there is no next heading, there is a previous heading)
 
-   * It's neither the first or last heading (i.e. there is both a previous and next heading)
+   * It's neither the first or last heading of n > 2 (i.e. there is both a previous and next heading)
 
 ### Do we need to take into account all of the above situations?
 
