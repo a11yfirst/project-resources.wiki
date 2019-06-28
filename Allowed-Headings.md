@@ -13,6 +13,7 @@ In this document, which details the varios scenarios we are accounting for in th
 ### `prevHeading == nextHeading`
 
 * Cursor is between `h4` and `h4`
+  * Allowed: `h3, h4, h5`
 
 ### `prevHeading > nextHeading`
 
