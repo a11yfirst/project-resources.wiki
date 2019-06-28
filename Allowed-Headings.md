@@ -16,6 +16,11 @@ The following are the broad scenarios with example cases:
   * Old: `h1, h2, h3, h4`
   * New: `h3, h4, h5`
 
+* Cursor is between `h3` and `h6`
+
+  * Old: `h1, h2, h3, h4`
+  * New: `h1, h2, h3, h4`
+
 ### `prevHeading == nextHeading`
 
 * Cursor is between `h4` and `h4`
@@ -31,6 +36,11 @@ The following are the broad scenarios with example cases:
   * New: `h2, h3, h4, h5`
 
 * Cursor is between `h5` and `h3`
+
+  * Old: `h1, h2, h3, h4, h5, h6`
+  * New: `h2, h3, h4, h5, h6`
+
+* Cursor is between `h6` and `h3`
 
   * Old: `h1, h2, h3, h4, h5, h6`
   * New: `h2, h3, h4, h5, h6`
