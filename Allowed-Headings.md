@@ -2,6 +2,8 @@
 
 In this document, which details the varios scenarios we are accounting for in the new algorithm that includes a look-ahead feature, we will refer to headings by their variable names `prevHeading` and `nextHeading`.
 
+The following are the broad scenarios with example cases:
+
 ### `prevHeading < nextHeading`
 
 * Cursor is between `h3` and `h4`
