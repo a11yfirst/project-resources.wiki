@@ -5,18 +5,23 @@ In this document, which details the varios scenarios we are accounting for in th
 ### `prevHeading < nextHeading`
 
 * Cursor is between `h3` and `h4`
-  * Allowed: `h3, h4`
+  * Old: `h1, h2, h3, h4`
+  * New: `h3, h4`
 
 * Cursor is between `h3` and `h5`
-  * Allowed: `h3, h4, h5`
+  * Old: `h1, h2, h3, h4`
+  * New: `h3, h4, h5`
 
 ### `prevHeading == nextHeading`
 
 * Cursor is between `h4` and `h4`
-  * Allowed: `h3, h4, h5`
+  * Old: `h1, h2, h3, h4, h5`
+  * New: `h3, h4, h5`
 
 ### `prevHeading > nextHeading`
 
 * Cursor is between `h4` and `h3`
+  * Old: `h1, h2, h3, h4, h5`
 
 * Cursor is between `h5` and `h3`
+  * Old" `h1, h2, h3, h4, h5, h6`
