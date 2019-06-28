@@ -26,4 +26,4 @@ The following are the broad scenarios with example cases:
   * Old: `h1, h2, h3, h4, h5`
 
 * Cursor is between `h5` and `h3`
-  * Old" `h1, h2, h3, h4, h5, h6`
+  * Old `h1, h2, h3, h4, h5, h6`
