@@ -7,23 +7,30 @@ The following are the broad scenarios with example cases:
 ### `prevHeading < nextHeading`
 
 * Cursor is between `h3` and `h4`
+
   * Old: `h1, h2, h3, h4`
   * New: `h3, h4`
 
 * Cursor is between `h3` and `h5`
+
   * Old: `h1, h2, h3, h4`
   * New: `h3, h4, h5`
 
 ### `prevHeading == nextHeading`
 
 * Cursor is between `h4` and `h4`
+
   * Old: `h1, h2, h3, h4, h5`
   * New: `h3, h4, h5`
 
 ### `prevHeading > nextHeading`
 
 * Cursor is between `h4` and `h3`
+
   * Old: `h1, h2, h3, h4, h5`
+  * New: `h2, h3, h4, h5`
 
 * Cursor is between `h5` and `h3`
-  * Old `h1, h2, h3, h4, h5, h6`
+
+  * Old: `h1, h2, h3, h4, h5, h6`
+  * New: `h2, h3, h4, h5, h6`
