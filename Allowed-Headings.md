@@ -1,6 +1,6 @@
 ## The scenarios for which decisions are needed
 
-This document details the various scenarios we account for in the new `Heading / Paragraph` algorithm that includes a look-ahead feature used in determining which heading levels are allowed in a particular situation.
+This document details the various scenarios we account for in the new `Heading / Paragraph` algorithm that includes a look-ahead feature used in determining which heading levels are allowed for a particular situation.
 
 We label the scenarios by referencing their variable names `indexPrev` and `indexNext`, which correspond to the previous and next heading, respectively, and have values based on their index into the headings array `[h1, h2, h3, h4, h5, h6]`. For example, the index value for the `h2` heading is `1`.
 
