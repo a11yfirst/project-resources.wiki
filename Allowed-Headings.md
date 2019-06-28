@@ -2,7 +2,7 @@
 
 In this document, which details the varios scenarios we are accounting for in the new algorithm that includes a look-ahead feature, we will refer to headings by their variable names `prevHeading` and `nextHeading`.
 
-### Cases where `prevHeading < nextHeading`
+### `prevHeading < nextHeading`
 
 * Cursor is between `h3` and `h4`
   * Allowed: `h3, h4`
@@ -12,4 +12,10 @@ In this document, which details the varios scenarios we are accounting for in th
 
 ### `prevHeading == nextHeading`
 
+* Cursor is between `h4` and `h4`
+
 ### `prevHeading > nextHeading`
+
+* Cursor is between `h4` and `h3`
+
+* Cursor is between `h5` and `h3`
