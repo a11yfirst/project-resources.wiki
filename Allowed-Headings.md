@@ -2,9 +2,9 @@
 
 This document details the various scenarios we are accounting for in the new `Heading / Paragraph` algorithm that includes a look-ahead feature used in determining which heading levels are allowed.
 
-We refer to the headings in the three different scenarios by their variable names `prevHeading` and `nextHeading`.
+We refer to the headings in the these scenarios by their variable names `prevHeading` and `nextHeading`.
 
-The following are the broad scenarios with example cases:
+The following are the three scenarios with example cases:
 
 ### `prevHeading < nextHeading`
 
