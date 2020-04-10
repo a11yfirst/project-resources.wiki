@@ -39,7 +39,11 @@ believe they fall into the following use cases:
 1. Users of the Drupal CKEditor module in conjunction with A11yFirst plugins
    (any or all)
 
-   * Upgrade the Drupal CKEditor module (see above).
+   * This would only apply to Drupal 8, as the A11yFirst module that Jon
+     Gunderson has created only works with version 8.
+
+   * Upgrade the CKEditor module for Drupal 8 when it becomes available (see
+     above).
 
    * A11yFirst plugins do not necessarily need to be updated. The A11yFirst
      Help plugin is the only A11yFirst plugin that has a version number encoded
