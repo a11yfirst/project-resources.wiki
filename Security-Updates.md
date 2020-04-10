@@ -1,4 +1,4 @@
-** 10 April 2020
+## 10 April 2020
 
 This document summarizes what we have learned about security vulnerabilities
 in CKEditor 4 and the Drupal 7 CKEditor module, which came to light when we
@@ -12,7 +12,7 @@ were patched in CKEditor 4.14, the latest version release on Mar. 5, 2020.
 We have tested all five of the A11yFirst plugins with CKEditor 4.14 and have
 not uncovered any problems with them. We have created a new distribution based
 on CKEditor 4.14, with its two security updates, and have uploaded new versions
-of all five A11yFirst plugins to the CKEditor Add-ons site.
+of all five A11yFirst plugins to the [CKEditor Add-ons site](https://ckeditor.com/cke4/addons/plugins/all).
 
 Regarding actions which should be taken by users of CKEditor and A11yFirst, I
 believe they fall into the following use cases:
@@ -48,4 +48,4 @@ believe they fall into the following use cases:
 1. Users of the A11yFirst plugins outside of Drupal or our GitHub distribution
 
    * No action is needed other than upgrading CKEditor to version 4.14.
-     Upgrading to A11yFirst plugins v1.2.4 is optional.
+     Upgrading the A11yFirst plugins to v1.2.4 is optional: [Add-ons list | CKEditor.com](https://ckeditor.com/cke4/addons/plugins/all).
