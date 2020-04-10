@@ -36,6 +36,8 @@ believe they fall into the following use cases:
 1. Users of the Drupal CKEditor module in conjunction with A11yFirst plugins
    (any or all)
 
+   * Upgrade the Drupal CKEditor module (see above).
+
    * A11yFirst plugins do not necessarily need to be updated. The A11yFirst
      Help plugin is the only A11yFirst plugin that has a version number encoded
      internally, and it has been updated to v1.2.4. This is the only change we
