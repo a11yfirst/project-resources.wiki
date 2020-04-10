@@ -42,7 +42,7 @@ believe they fall into the following use cases:
 
 1. Users of the A11yFirst distribution editor (outside of Drupal)
 
-   * Upgrade to A11yFirst v1.2.4, at https://github.com/a11yfirst/distribution,
+   * Upgrade to A11yFirst v1.2.4, at https://github.com/a11yfirst/distribution/releases,
      which includes our customized version of CKEditor 4.14
 
 1. Users of the A11yFirst plugins outside of Drupal or our GitHub distribution
