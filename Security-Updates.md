@@ -48,4 +48,5 @@ believe they fall into the following use cases:
 1. Users of the A11yFirst plugins outside of Drupal or our GitHub distribution
 
    * No action is needed other than upgrading CKEditor to version 4.14.
-     Upgrading the A11yFirst plugins to v1.2.4 is optional: [Add-ons list | CKEditor.com](https://ckeditor.com/cke4/addons/plugins/all).
+     [Upgrading the A11yFirst plugins to v1.2.4](https://ckeditor.com/cke4/addons/search/plugins/a11yfirst)
+     is optional.
