@@ -1,4 +1,4 @@
-## 10 April 2020
+## 10 April 2020: CKEditor 4.14 and Drupal CKEditor modules
 
 This document summarizes what we have learned about security vulnerabilities
 in CKEditor 4 and the Drupal 7 CKEditor module, which came to light when we
