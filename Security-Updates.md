@@ -2,8 +2,8 @@
 
 This document summarizes what we have learned about security vulnerabilities
 in CKEditor 4 and the Drupal 7 CKEditor module, which came to light when we
-were alerted to this post: https://www.drupal.org/sa-contrib-2020-007 by 
-Jemma Ku, and the actions we have taken with A11yFirst in response.
+were alerted to this security advisory at https://www.drupal.org/sa-contrib-2020-007
+by Jemma Ku, and the actions we have taken with A11yFirst in response.
 
 It appears that there was not only a security vulnerability in the Drupal 7
 CKEditor module, but CKEditor itself contained two vulnerabilities, which
